@@ -1,1 +1,1 @@
-Read about modified builds! (HERE)[#]
+Read about modified builds! [Here](#)
