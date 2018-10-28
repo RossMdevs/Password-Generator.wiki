@@ -1,0 +1,21 @@
+# OLD METHOD: SUPPORT ENDING OCT, 31 2018 (HALLOWEEN) 
+What's localhost, and how do I do it? Oct 31, 2018! 
+======
+Localhost is the method of setting a Local Host server up on your L.A.N (Local Access Network). Where the device (Preferably, your PC) accesses http://localhost and other devices access http://ipv4here
+
+
+##### THAT'S AMAZING! how can it be done?
+
+* [XAMPP (Beginners)](https://www.apachefriends.org/index.html)
+* IIS 7+ (Experienced/Advanced) 
+
+
+
+#### READ-PLEASE
+
+When you first download these files open ``main.js`` and go to line 15/16! Edit this ``   win.loadURL('http://localhost:8080/')`` and change ```('')``` to your URL/File location!
+
+Ex.  `win.loadURL('http://localhost:8080/')` or  `win.loadFILE('c:\users\example\Desktop\master\')`
+
+Too load a URL use ``win.loadURL`` 
+Too load a FILE use ``win.loadFILE``
