@@ -1,5 +1,6 @@
- > **Highly Deprecreated Method, this method is both Unreliable and Not well supported/documented!**
- > Support ends Oct 31, 2018 Documentation End: **Jan 1, 2019**
+ > **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
+ 
+> Support ends **Oct 31, 2018** Documentation End: **Jan 1, 2019**
 
 What's localhost, and how do I do it? Oct 31, 2018! 
 
