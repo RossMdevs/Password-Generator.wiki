@@ -1,6 +1,8 @@
-# OLD METHOD: SUPPORT ENDING OCT, 31 2018 (HALLOWEEN) 
+ > **Highly Deprecreated Method, this method is both Unreliable and Not well supported/documented!**
+ > Support ends Oct 31, 2018 Documentation End: **Jan 1, 2019**
+
 What's localhost, and how do I do it? Oct 31, 2018! 
-======
+
 Localhost is the method of setting a Local Host server up on your L.A.N (Local Access Network). Where the device (Preferably, your PC) accesses http://localhost and other devices access http://ipv4here
 
 
