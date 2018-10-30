@@ -4,6 +4,11 @@
 
 What's localhost, and how do I do it? Oct 31, 2018! 
 
+* NodeJS
+* GIT-BASH
+
+**Not linked, due to this being archived**
+
 Localhost is the method of setting a Local Host server up on your L.A.N (Local Access Network). Where the device (Preferably, your PC) accesses http://localhost and other devices access http://ipv4here
 
 
