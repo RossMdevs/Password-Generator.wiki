@@ -1,4 +1,7 @@
- > **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
+
+ **This method requires configuration with XAMPP**
+***
+> **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
  
 > Support ends **Oct 31, 2018** Documentation End: **Jan 1, 2019**
 
@@ -24,5 +27,6 @@ When you first download these files open ``main.js`` and go to line 15/16! Edit 
 
 Ex.  `win.loadURL('http://localhost:8080/')` or  `win.loadFILE('c:\users\example\Desktop\master\')`
 
-Too load a URL use ``win.loadURL`` 
-Too load a FILE use ``win.loadFILE``
+To load a URL use ``win.loadURL`` 
+
+To load a FILE use ``win.loadFILE``
